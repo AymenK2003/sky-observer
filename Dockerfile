@@ -12,7 +12,7 @@ RUN npm run build
 # =============================================================================
 # Stage 2: Unified CPU-Slim Runtime (FastAPI + CPU PyTorch + OpenCV + Frontend)
 # =============================================================================
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
